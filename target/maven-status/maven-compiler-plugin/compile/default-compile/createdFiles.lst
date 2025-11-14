@@ -1,0 +1,5 @@
+com\example\webscanner\ScanController$ScanRequest.class
+com\example\webscanner\Application.class
+com\example\webscanner\ScanController.class
+com\example\webscanner\ElementInfo.class
+com\example\webscanner\WebScannerService.class
